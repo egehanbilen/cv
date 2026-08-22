@@ -4,3 +4,4 @@ variant-*.html
 
 # macOS
 .DS_Store
+._*
